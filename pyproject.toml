@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ase_pyvista"
+version = "0.1.0"
+description = "Make 3D plots of ASE Atoms objects with PyVista"
+readme = "README.md"
+requires-python = ">=3.8, <4"
+license = { text = "GPL-3.0" }
+authors = [
+  { name = "Raffaele Cheula", email = "cheula.raffaele@gmail.com" }
+]
+urls = { "Source" = "https://github.com/raffaelecheula/ase_pyvista.git" }
+dependencies = [
+    "numpy",
+    "ase",
+    "pyvista",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ase_pyvista*"]
+exclude = ["examples*"]
